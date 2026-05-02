@@ -1,0 +1,10 @@
+alliance_key,name,alliance_type,region_key,formation_year,official_url,notes
+nato,North Atlantic Treaty Organization,collective_defense,europe,1949,https://www.nato.int/,"Collective defense alliance based on the North Atlantic Treaty."
+au,African Union,regional_organization,africa,2002,https://au.int/,"Continental organization with peace and security architecture."
+asean,Association of Southeast Asian Nations,regional_organization,indo_pacific,1967,https://asean.org/,"Regional organization central to Southeast Asian diplomacy."
+eu,European Union,regional_union,europe,1993,https://european-union.europa.eu/,"Regional union with major economic, regulatory, and diplomatic power."
+quad,Quadrilateral Security Dialogue,minilateral_forum,indo_pacific,2007,https://www.dfat.gov.au/international-relations/regional-architecture/quad,"Minilateral forum involving Australia, India, Japan, and the United States."
+aukus,AUKUS,security_partnership,indo_pacific,2021,https://www.royalnavy.mod.uk/news-and-latest-activity/features/aukus,"Security partnership involving Australia, the United Kingdom, and the United States."
+brics,BRICS,intergovernmental_forum,global_south,2009,https://brics-russia2024.ru/en/,"Forum associated with emerging powers and multipolarity."
+g7,Group of Seven,intergovernmental_forum,global,1975,https://www.g7italy.it/en/,"Forum of advanced industrial economies."
+g20,Group of Twenty,intergovernmental_forum,global,1999,https://www.g20.org/,"Forum for global economic coordination."

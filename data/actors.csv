@@ -1,0 +1,15 @@
+actor_key,actor_name,actor_type,primary_region,description,priority
+united_states,United States,state,global,"Major military, financial, technological, and institutional power in the contemporary international system.",1
+china,China,state,indo_pacific,"Major rising power central to industrial production, regional order, technology competition, and global development finance.",1
+russia,Russia,state,eurasia,"Major military and energy power central to Eurasian security, nuclear deterrence, and post-Soviet geopolitics.",1
+european_union,European Union,regional_organization,europe,"Regional organization and economic bloc with major regulatory, trade, development, and diplomatic influence.",1
+india,India,state,indo_pacific,"Major South Asian and Indo-Pacific power with growing demographic, economic, military, and diplomatic influence.",1
+african_union,African Union,regional_organization,africa,"Continental organization central to African diplomacy, security cooperation, development, and regional governance.",1
+asean,Association of Southeast Asian Nations,regional_organization,indo_pacific,"Regional organization central to Southeast Asian diplomacy, regionalism, and strategic balancing.",1
+brics,BRICS,intergovernmental_forum,global_south,"Intergovernmental grouping associated with multipolarity, development finance, and Global South coordination.",2
+g7,Group of Seven,intergovernmental_forum,global,"Forum of advanced industrial economies with influence over finance, sanctions, development, and global governance.",2
+g20,Group of Twenty,intergovernmental_forum,global,"Forum connecting advanced and emerging economies in global economic governance.",1
+nato,North Atlantic Treaty Organization,security_alliance,europe,"Collective defense alliance central to transatlantic security and European military order.",1
+world_bank,World Bank,development_institution,global,"Development finance institution central to development lending, poverty reduction, and economic policy.",1
+imf,International Monetary Fund,financial_institution,global,"Global financial institution central to monetary stability, crisis lending, debt, and macroeconomic policy.",1
+wto,World Trade Organization,trade_institution,global,"Institutional framework for global trade rules and trade dispute settlement.",1

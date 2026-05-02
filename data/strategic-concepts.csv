@@ -1,0 +1,16 @@
+concept_key,concept_name,concept_family,description,priority
+balance_of_power,Balance of Power,international_relations,"Distribution of power intended to prevent domination by a single actor or coalition.",1
+hegemony,Hegemony,global_order,"Dominant power position involving material capability, institutional influence, and legitimacy claims.",1
+multipolarity,Multipolarity,global_order,"International system with multiple major centers of power.",1
+great_power_competition,Great Power Competition,strategy,"Strategic rivalry among major powers over security, institutions, technology, and global order.",1
+deterrence,Deterrence,security,"Use of capability and credibility to prevent adversary action by threat of cost.",1
+strategic_autonomy,Strategic Autonomy,foreign_policy,"Capacity of actors to make independent strategic choices despite alliance, economic, or institutional constraints.",1
+nonalignment,Nonalignment,global_south,"Political strategy of avoiding full alignment with dominant power blocs while preserving autonomy.",1
+dependency,Dependency,political_economy,"Condition in which development, finance, trade, or security options are constrained by external structures.",1
+world_systems_analysis,World-Systems Analysis,political_economy,"Analysis of core, semi-periphery, and periphery relations within historical capitalism.",2
+weaponized_interdependence,Weaponized Interdependence,political_economy,"Use of network centrality in finance, technology, trade, or infrastructure for coercive power.",1
+securitization,Securitization,security_theory,"Process by which issues are framed as security threats requiring exceptional measures.",2
+critical_geopolitics,Critical Geopolitics,theory,"Study of how maps, narratives, categories, and representations produce geopolitical meaning.",1
+global_governance,Global Governance,institutions,"Institutional and normative coordination of transnational problems without world government.",1
+human_security,Human Security,security,"People-centered security framework focused on survival, dignity, livelihood, health, and freedom from fear and want.",2
+climate_security,Climate Security,environment,"Security implications of climate stress, vulnerability, adaptation, displacement, and ecological disruption.",2

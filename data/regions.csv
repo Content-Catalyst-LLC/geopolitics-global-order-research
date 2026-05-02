@@ -1,0 +1,12 @@
+region_key,region_name,region_type,parent_region,description,priority
+global,Global,global,,"The global international system and world-order level of analysis.",1
+europe,Europe,continent,global,"European regional order, EU politics, NATO, security architecture, and historical state-system development.",1
+eurasia,Eurasia,transregional,global,"Continental strategic space linking Europe, Russia, Central Asia, China, and major land corridors.",1
+indo_pacific,Indo-Pacific,maritime_region,global,"Maritime and strategic region linking the Indian Ocean, Pacific Ocean, East Asia, South Asia, and Oceania.",1
+middle_east,Middle East,region,global,"Strategic region shaped by energy systems, external intervention, conflict, religious politics, and trade corridors.",1
+africa,Africa,continent,global,"Continental geopolitical space shaped by sovereignty, development, extraction, demographics, regional institutions, and postcolonial order.",1
+latin_america,Latin America,region,global,"Region shaped by hemispheric power, dependency, commodities, development, debt, and autonomy politics.",2
+arctic,Arctic,strategic_region,global,"Climate-sensitive strategic region involving shipping, resources, Indigenous communities, and military positioning.",2
+global_south,Global South,transregional,global,"Political and analytical category for states and communities shaped by colonialism, development inequality, and institutional asymmetry.",1
+maritime_chokepoints,Maritime Chokepoints,strategic_corridor,global,"Strategic maritime passages central to trade, energy security, naval power, and supply-chain risk.",1
+digital_infrastructure,Digital Infrastructure Space,infrastructure_zone,global,"Undersea cables, satellites, cloud systems, data centers, standards, cyber systems, and platform infrastructure.",2
